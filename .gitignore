@@ -1,0 +1,14 @@
+# Maven
+target/
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code (por si acaso)
+.vscode/
+
+# OS
+.DS_Store
